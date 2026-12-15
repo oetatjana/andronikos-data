@@ -459,7 +459,7 @@ const markets = [
 document.getElementById("mkts").innerHTML = markets.map(([n,c])=>`<div class="mkt"><strong>${n}</strong><span>${c}</span></div>`).join("");
 const tick = markets.slice(0,-1).map(([n])=>`<span>${n}</span>`).join("");
 document.getElementById("track").innerHTML = tick + tick;
-document.getElementById("checks").innerHTML = markets.slice(0,10).map(([n],i)=>
+document.getElementById("checks").innerHTML = [...markets.slice(0,10).map(([n])=>n), "Other"].map((n,i)=>
   `<label for="m-${i}"><input type="checkbox" id="m-${i}" name="markets" value="${n}">${n}</label>`).join("");
 
 document.getElementById("copyBtn").addEventListener("click", e=>{
