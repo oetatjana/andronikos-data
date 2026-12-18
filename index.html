@@ -6,8 +6,13 @@
 <title>Andronikos Data · Marketplace listings for European marketplaces</title>
 <meta name="description" content="Andronikos Data runs your marketplace operation on Kaufland, Allegro, Galeria, Bol, Faire and 30+ European marketplaces: store setup, product listings, customer messages and warehouse management.">
 <link rel="canonical" href="https://andronikos-data.com/">
+<link rel="alternate" hreflang="en" href="https://andronikos-data.com/">
+<link rel="alternate" hreflang="de" href="https://andronikos-data.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://andronikos-data.com/">
 <meta name="theme-color" content="#0f4d32">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
 <meta property="og:site_name" content="Andronikos Data">
 <meta property="og:url" content="https://andronikos-data.com/">
 <meta property="og:title" content="Andronikos Data · Marketplace listings for European marketplaces">
@@ -239,6 +244,11 @@ legend{font-size:13.5px;font-weight:500;margin-bottom:8px}
   .nav .btn{display:none}
   body{padding-bottom:72px}
 }
+.langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:7px;padding:2px;font:500 12px/1 var(--mono);letter-spacing:.06em}
+.langs a{padding:6px 8px;border-radius:5px;text-decoration:none;color:var(--muted)}
+.langs a:hover{color:var(--ink)}
+.langs a[aria-current]{background:var(--tint);color:var(--ink)}
+@media (max-width:860px){.langs{margin-left:auto}.nav .btn{margin-left:0}}
 </style>
 </head>
 <body>
@@ -263,6 +273,7 @@ legend{font-size:13.5px;font-weight:500;margin-bottom:8px}
       <a href="#why">Why us</a>
       <a href="#faq">FAQ</a>
     </nav>
+    <div class="langs" aria-label="Language"><a href="/" aria-current="true" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de">DE</a></div>
     <a class="btn btn-primary" href="#contact" data-review>Free listing review</a>
   </div>
 </header>

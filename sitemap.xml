@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://andronikos-data.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andronikos-data.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://andronikos-data.com/de/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://andronikos-data.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andronikos-data.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://andronikos-data.com/de/"/>
+    <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>
